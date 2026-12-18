@@ -345,3 +345,82 @@ h3 {
 .footer a {
 	color: #F5A623;
 }
+
+@media (max-width: 700px) {
+	.header {
+		padding: 12px 5%;
+	}
+
+	.header img {
+		width: 220px;
+		height: auto;
+	}
+
+	.nav {
+		padding: 0;
+	}
+
+	.nav ul {
+		overflow-x: auto;
+		white-space: nowrap;
+	}
+
+	.nav li {
+		float: none;
+		display: inline-block;
+	}
+
+	.nav a {
+		padding: 13px 14px;
+	}
+
+	.nav a::after {
+		left: 14px;
+		right: 14px;
+	}
+
+	.content {
+		padding: 20px 15px 40px 15px;
+	}
+
+	h2 {
+		font-size: 22px;
+	}
+
+	.productos {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 12px;
+	}
+
+	.producto {
+		padding: 8px;
+	}
+
+	.producto h4 {
+		font-size: 13px;
+	}
+
+	.bienvenida {
+		padding: 5px 18px 18px 18px;
+	}
+
+	.derecha {
+		float: none;
+		width: 100%;
+		height: auto;
+		margin: 0 0 15px 0;
+	}
+
+	.formulario input[type="text"], .formulario input[type="email"], .formulario input[type="password"], .formulario select, .formulario textarea {
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.tabla {
+		font-size: 13px;
+	}
+
+	.tabla th, .tabla td {
+		padding: 7px;
+	}
+}
