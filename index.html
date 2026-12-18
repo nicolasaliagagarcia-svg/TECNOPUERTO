@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TECNOPUERTO - Inicio</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="container">
+	<div class="header">
+		<a href="index.html"><img src="images/logo.png" width="320" height="64" alt="TECNOPUERTO"/></a>
+	</div>
+	<div class="nav">
+		<ul>
+			<li><a href="index.html" class="activo">Inicio</a></li>
+			<li><a href="nosotros.html">Nosotros</a></li>
+			<li><a href="tienda.html">Productos</a></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="carrito.html">Carrito (<span id="contador">0</span>)</a></li>
+			<li><a href="login.html">Ingresar</a></li>
+		</ul>
+	</div>
+	<div class="content" id="contenido">
+		<div class="banner">
+			<a href="tienda.html"><img src="images/banner1.jpg" width="910" height="300" alt="" class="slide visible"/></a>
+			<a href="tienda.html"><img src="images/banner2.jpg" width="910" height="300" alt="" class="slide"/></a>
+			<a href="tienda.html"><img src="images/banner3.jpg" width="910" height="300" alt="" class="slide"/></a>
+		</div>
+		<h2>Lo más vendido</h2>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/ryzen7-5700x.jpg" width="200" height="150" alt="AMD Ryzen 7 5700X"/>
+				<h4>AMD Ryzen 7 5700X</h4>
+				<p class="precio">S/ 699.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p1', 'AMD Ryzen 7 5700X', 699)">
+			</div>
+			<div class="producto">
+				<img src="images/corsair-ddr4.jpg" width="200" height="150" alt="Corsair Vengeance 2x8GB DDR4"/>
+				<h4>Corsair Vengeance 2x8GB DDR4</h4>
+				<p class="precio">S/ 199.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p6', 'Corsair Vengeance 2x8GB DDR4', 199)">
+			</div>
+			<div class="producto">
+				<img src="images/rtx-4070.jpg" width="200" height="150" alt="Gigabyte RTX 4070 Aero 12GB"/>
+				<h4>Gigabyte RTX 4070 Aero 12GB</h4>
+				<p class="precio">S/ 2699.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p10', 'Gigabyte RTX 4070 Aero 12GB', 2699)">
+			</div>
+			<div class="producto">
+				<img src="images/teclado-mouse.jpg" width="200" height="150" alt="Teclado y mouse inalámbrico"/>
+				<h4>Teclado y mouse inalámbrico</h4>
+				<p class="precio">S/ 99.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p11', 'Teclado y mouse inalámbrico', 99)">
+			</div>
+		</div>
+		<div class="bienvenida">
+			<h3>¿Por qué comprar en TECNOPUERTO?</h3>
+			<ul class="lista">
+				<li>Productos originales con garantía.</li>
+				<li>Te ayudamos a elegir piezas que sean compatibles.</li>
+				<li>Puedes pagar con Yape, Plin o tarjeta.</li>
+				<li>Recojo en tienda o envío dentro de Ilo.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="footer">
+		<p>TECNOPUERTO &copy; 2026 - Ilo, Moquegua</p>
+	</div>
+</div>
+<script src="js/tienda.js"></script>
+</body>
+</html>

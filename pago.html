@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TECNOPUERTO - Pago</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="container">
+	<div class="header">
+		<a href="index.html"><img src="images/logo.png" width="320" height="64" alt="TECNOPUERTO"/></a>
+	</div>
+	<div class="nav">
+		<ul>
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="nosotros.html">Nosotros</a></li>
+			<li><a href="tienda.html">Productos</a></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="carrito.html" class="activo">Carrito (<span id="contador">0</span>)</a></li>
+			<li><a href="login.html">Ingresar</a></li>
+		</ul>
+	</div>
+	<div class="content" id="contenido">
+		<h2>Pago</h2>
+		<p>Total a pagar: <strong id="total">S/ 0.00</strong></p>
+		<form id="form-pago" class="formulario" onsubmit="return pagar()">
+			<p>
+				<label for="nombre">Nombre completo</label><br>
+				<input type="text" id="nombre" required>
+			</p>
+			<p>
+				<label for="dni">DNI</label><br>
+				<input type="text" id="dni" maxlength="8" required>
+			</p>
+			<p>
+				<label for="direccion">Dirección de entrega</label><br>
+				<input type="text" id="direccion" required>
+			</p>
+			<p>
+				<label for="metodo">Forma de pago</label><br>
+				<select id="metodo">
+					<option>Yape</option>
+					<option>Plin</option>
+					<option>Tarjeta Visa</option>
+				</select>
+			</p>
+			<p><input type="submit" class="boton" value="Confirmar pedido"></p>
+		</form>
+		<p id="mensaje" class="mensaje"></p>
+	</div>
+	<div class="footer">
+		<p>TECNOPUERTO &copy; 2026 - Ilo, Moquegua</p>
+	</div>
+</div>
+<script src="js/tienda.js"></script>
+</body>
+</html>

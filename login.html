@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TECNOPUERTO - Ingresar</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="container">
+	<div class="header">
+		<a href="index.html"><img src="images/logo.png" width="320" height="64" alt="TECNOPUERTO"/></a>
+	</div>
+	<div class="nav">
+		<ul>
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="nosotros.html">Nosotros</a></li>
+			<li><a href="tienda.html">Productos</a></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="carrito.html">Carrito (<span id="contador">0</span>)</a></li>
+			<li><a href="login.html" class="activo">Ingresar</a></li>
+		</ul>
+	</div>
+	<div class="content" id="contenido">
+		<h2>Ingresar</h2>
+		<form class="formulario" onsubmit="return ingresar()">
+			<p>
+				<label for="correo">Correo</label><br>
+				<input type="email" id="correo" required>
+			</p>
+			<p>
+				<label for="clave">Contraseña</label><br>
+				<input type="password" id="clave" required>
+			</p>
+			<p><input type="submit" class="boton" value="Ingresar"></p>
+		</form>
+		<p id="mensaje" class="mensaje"></p>
+		<p><input type="button" class="boton gris" value="Cerrar sesión" onclick="salir()"></p>
+	</div>
+	<div class="footer">
+		<p>TECNOPUERTO &copy; 2026 - Ilo, Moquegua</p>
+	</div>
+</div>
+<script src="js/tienda.js"></script>
+</body>
+</html>

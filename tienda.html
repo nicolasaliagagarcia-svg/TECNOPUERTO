@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TECNOPUERTO - Productos</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="container">
+	<div class="header">
+		<a href="index.html"><img src="images/logo.png" width="320" height="64" alt="TECNOPUERTO"/></a>
+	</div>
+	<div class="nav">
+		<ul>
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="nosotros.html">Nosotros</a></li>
+			<li><a href="tienda.html" class="activo">Productos</a></li>
+			<li><a href="contacto.html">Contacto</a></li>
+			<li><a href="carrito.html">Carrito (<span id="contador">0</span>)</a></li>
+			<li><a href="login.html">Ingresar</a></li>
+		</ul>
+	</div>
+	<div class="content" id="contenido">
+		<h2>Nuestros productos</h2>
+		<p>Elige lo que necesitas y presiona Agregar. Los precios están en soles.</p>
+		<h3>Procesadores</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/ryzen7-5700x.jpg" width="200" height="150" alt="AMD Ryzen 7 5700X"/>
+				<h4>AMD Ryzen 7 5700X</h4>
+				<p class="precio">S/ 699.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p1', 'AMD Ryzen 7 5700X', 699)">
+			</div>
+			<div class="producto">
+				<img src="images/core-i7-12700kf.jpg" width="200" height="150" alt="Intel Core i7 12700KF"/>
+				<h4>Intel Core i7 12700KF</h4>
+				<p class="precio">S/ 1149.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p2', 'Intel Core i7 12700KF', 1149)">
+			</div>
+		</div>
+		<h3>Placas madre</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/asus-tuf-b450.jpg" width="200" height="150" alt="ASUS TUF Gaming B450-Plus"/>
+				<h4>ASUS TUF Gaming B450-Plus</h4>
+				<p class="precio">S/ 399.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p3', 'ASUS TUF Gaming B450-Plus', 399)">
+			</div>
+			<div class="producto">
+				<img src="images/msi-x470.jpg" width="200" height="150" alt="MSI X470 Gaming Plus Max"/>
+				<h4>MSI X470 Gaming Plus Max</h4>
+				<p class="precio">S/ 459.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p4', 'MSI X470 Gaming Plus Max', 459)">
+			</div>
+		</div>
+		<h3>Memorias RAM</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/hyperx-fury.jpg" width="200" height="150" alt="HyperX Fury 8GB DDR4"/>
+				<h4>HyperX Fury 8GB DDR4</h4>
+				<p class="precio">S/ 109.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p5', 'HyperX Fury 8GB DDR4', 109)">
+			</div>
+			<div class="producto">
+				<img src="images/corsair-ddr4.jpg" width="200" height="150" alt="Corsair Vengeance 2x8GB DDR4"/>
+				<h4>Corsair Vengeance 2x8GB DDR4</h4>
+				<p class="precio">S/ 199.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p6', 'Corsair Vengeance 2x8GB DDR4', 199)">
+			</div>
+		</div>
+		<h3>Almacenamiento</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/kingston-nv2.jpg" width="200" height="150" alt="SSD Kingston NV2 2TB"/>
+				<h4>SSD Kingston NV2 2TB</h4>
+				<p class="precio">S/ 449.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p7', 'SSD Kingston NV2 2TB', 449)">
+			</div>
+			<div class="producto">
+				<img src="images/ssd-nvme.jpg" width="200" height="150" alt="SSD NVMe M.2 512GB"/>
+				<h4>SSD NVMe M.2 512GB</h4>
+				<p class="precio">S/ 159.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p8', 'SSD NVMe M.2 512GB', 159)">
+			</div>
+		</div>
+		<h3>Tarjetas de video</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/rtx-3050.jpg" width="200" height="150" alt="ZOTAC RTX 3050 8GB"/>
+				<h4>ZOTAC RTX 3050 8GB</h4>
+				<p class="precio">S/ 849.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p9', 'ZOTAC RTX 3050 8GB', 849)">
+			</div>
+			<div class="producto">
+				<img src="images/rtx-4070.jpg" width="200" height="150" alt="Gigabyte RTX 4070 Aero 12GB"/>
+				<h4>Gigabyte RTX 4070 Aero 12GB</h4>
+				<p class="precio">S/ 2699.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p10', 'Gigabyte RTX 4070 Aero 12GB', 2699)">
+			</div>
+		</div>
+		<h3>Accesorios</h3>
+		<div class="productos">
+			<div class="producto">
+				<img src="images/teclado-mouse.jpg" width="200" height="150" alt="Teclado y mouse inalámbrico"/>
+				<h4>Teclado y mouse inalámbrico</h4>
+				<p class="precio">S/ 99.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p11', 'Teclado y mouse inalámbrico', 99)">
+			</div>
+			<div class="producto">
+				<img src="images/fuente-620w.jpg" width="200" height="150" alt="Fuente Corsair HX620 620W"/>
+				<h4>Fuente Corsair HX620 620W</h4>
+				<p class="precio">S/ 329.00</p>
+				<input type="button" class="boton" value="Agregar" onclick="agregar(this, 'p12', 'Fuente Corsair HX620 620W', 329)">
+			</div>
+		</div>
+	</div>
+	<div class="footer">
+		<p>TECNOPUERTO &copy; 2026 - Ilo, Moquegua</p>
+	</div>
+</div>
+<script src="js/tienda.js"></script>
+</body>
+</html>

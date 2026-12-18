@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TECNOPUERTO - Contacto</title>
+<link href="css/estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="container">
+	<div class="header">
+		<a href="index.html"><img src="images/logo.png" width="320" height="64" alt="TECNOPUERTO"/></a>
+	</div>
+	<div class="nav">
+		<ul>
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="nosotros.html">Nosotros</a></li>
+			<li><a href="tienda.html">Productos</a></li>
+			<li><a href="contacto.html" class="activo">Contacto</a></li>
+			<li><a href="carrito.html">Carrito (<span id="contador">0</span>)</a></li>
+			<li><a href="login.html">Ingresar</a></li>
+		</ul>
+	</div>
+	<div class="content" id="contenido">
+		<h2>Contacto</h2>
+		<p>Escríbenos si tienes una duda sobre algún producto.</p>
+		<form class="formulario" onsubmit="return enviarConsulta()">
+			<p>
+				<label for="nombre">Nombre</label><br>
+				<input type="text" id="nombre" required>
+			</p>
+			<p>
+				<label for="correo">Correo</label><br>
+				<input type="email" id="correo" required>
+			</p>
+			<p>
+				<label for="consulta">Consulta</label><br>
+				<textarea id="consulta" rows="5" required></textarea>
+			</p>
+			<p><input type="submit" class="boton" value="Enviar"></p>
+		</form>
+		<p id="mensaje" class="mensaje"></p>
+	</div>
+	<div class="footer">
+		<p>TECNOPUERTO &copy; 2026 - Ilo, Moquegua</p>
+	</div>
+</div>
+<script src="js/tienda.js"></script>
+</body>
+</html>
